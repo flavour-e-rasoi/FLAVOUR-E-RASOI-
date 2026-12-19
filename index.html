@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLAVOUR-E-RASOI Indian spices</title>
+<meta name="claude:search" content="A colourful online store for an Indian spices brand called FLAVOUR-E-RASOI. Browse ground and whole spices, add to cart, check a delivery PIN code, order by Cash on Delivery or WhatsApp, read the blog, and manage products and orders in a built-in admin panel. Mustard, orange and green kitchen-inspired design.">
+<meta name="description" content="Buy Indian spices online: pure turmeric powder, coriander powder, red chilli powder, cumin and whole spices from FLAVOUR-E-RASOI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet">
+<style>
+/* Plan: Indian kitchen counter. Cream paper, mustard/orange/green, chunky Rozha One headlines, rounded cards, dotted rangoli dividers. Boldness lives in the hero bowls. */
+:root{--mustard:#E5A100;--orange:#F26A1B;--green:#2E8B3E;--cream:#FFF7E3;--paper:#FFFDF6;--ink:#2B1A0E;--muted:#6E5A48;--line:#EBD9B4;--red:#C62818;
+--fd:'Rozha One',Georgia,serif;--fb:'Hind',system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:500 16px/1.55 var(--fb);background-image:radial-gradient(#f0d9a0 1.2px,transparent 1.3px);background-size:22px 22px}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--fd);font-weight:400;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,3.6rem)}h2{font-size:clamp(1.5rem,3.6vw,2.2rem)}h3{font-size:1.2rem}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+.promo{background:var(--green);color:#fff;text-align:center;font-weight:600;font-size:.92rem;padding:7px 12px}
+header.top{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:3px solid var(--mustard);box-shadow:0 4px 14px rgba(120,70,0,.08)}
+.bar{display:flex;align-items:center;gap:12px;padding:8px 0}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;flex:none}
+.logo b{font-family:var(--fd);font-weight:400;font-size:1.15rem;line-height:1;color:var(--ink);display:block}
+.logo small{display:block;font-size:.62rem;color:var(--orange);font-weight:700;letter-spacing:.02em}
+nav.main{display:flex;gap:2px;margin-left:8px;flex-wrap:wrap}
+nav.main a{padding:6px 10px;border-radius:99px;text-decoration:none;font-weight:600;font-size:.95rem}
+nav.main a:hover,nav.main a.on{background:var(--mustard);color:var(--ink)}
+.sbox{position:relative;flex:1;min-width:120px;max-width:300px;margin-left:auto}
+.sbox input{width:100%;border:2px solid var(--line);border-radius:99px;padding:7px 14px;background:#fff}
+#sug{position:absolute;top:110%;left:0;right:0;background:#fff;border:2px solid var(--mustard);border-radius:14px;overflow:hidden;display:none;z-index:40}
+#sug a{display:flex;justify-content:space-between;padding:9px 14px;text-decoration:none;border-bottom:1px solid var(--line)}
+#sug a:hover{background:var(--cream)}
+.ibtn{position:relative;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:2px solid var(--line);background:#fff;cursor:pointer;text-decoration:none;flex:none}
+.ibtn:hover{border-color:var(--orange)}
+.badge{position:absolute;top:-5px;right:-5px;background:var(--orange);color:#fff;border-radius:99px;font-size:.72rem;font-weight:700;min-width:20px;height:20px;display:grid;place-items:center;padding:0 5px}
+#burger{display:none}
+@media(max-width:860px){#burger{display:grid}nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);flex-direction:column;padding:10px 16px;border-bottom:3px solid var(--mustard);margin:0}nav.main.open{display:flex}.sbox{max-width:none}.logo small{display:none}}
+@media(max-width:520px){.sbox{order:5;flex-basis:100%;max-width:none}.bar{flex-wrap:wrap}.sbox{margin:0}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid var(--ink);background:var(--orange);color:#fff;font-weight:700;padding:10px 20px;border-radius:99px;cursor:pointer;text-decoration:none;box-shadow:0 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--ink)}
+.btn:active{transform:translateY(4px);box-shadow:none}
+.btn.g{background:var(--green)}.btn.y{background:var(--mustard);color:var(--ink)}.btn.w{background:#fff;color:var(--ink)}.btn.sm{padding:6px 14px;font-size:.88rem;box-shadow:0 3px 0 var(--ink)}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.hero{padding:34px 0 20px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.hero .tag{display:inline-block;background:var(--green);color:#fff;border-radius:99px;padding:4px 14px;font-weight:700;font-size:.85rem;margin-bottom:12px}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p{font-size:1.1rem;color:var(--muted);margin:12px 0 20px;max-width:46ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.heroart{background:var(--mustard);border:3px solid var(--ink);border-radius:36px 36px 120px 36px;padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:6px;box-shadow:8px 8px 0 var(--green)}
+.heroart svg{width:100%;height:auto;animation:bob 4s ease-in-out infinite}
+.heroart svg:nth-child(2){animation-delay:.6s}.heroart svg:nth-child(3){animation-delay:1.2s}.heroart svg:nth-child(4){animation-delay:1.8s}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.rangoli{height:18px;margin:6px 0;background:radial-gradient(circle,var(--orange) 3px,transparent 3.5px) 0 50%/24px 18px repeat-x,radial-gradient(circle,var(--green) 3px,transparent 3.5px) 12px 50%/24px 18px repeat-x}
+section.s{padding:28px 0}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.sh p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:18px}
+.card{background:var(--paper);border:2px solid var(--ink);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;box-shadow:5px 5px 0 var(--line);position:relative}
+.card .im{background:var(--cream);display:grid;place-items:center;padding:12px 0 4px;border-bottom:2px dashed var(--line);position:relative}
+.card .im svg,.card .im img{height:170px;width:auto;max-width:90%;object-fit:contain}
+.card .bd{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .bd h3 a{text-decoration:none}
+.hi{color:var(--orange);font-weight:700;font-size:.85rem}
+.price{font-weight:700;font-size:1.15rem}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sp{flex:1}
+.pill{display:inline-block;border-radius:99px;padding:2px 10px;font-size:.78rem;font-weight:700;background:var(--mustard);color:var(--ink)}
+.pill.g{background:#d7f0dc;color:#17602a}.pill.r{background:#fde0db;color:var(--red)}.pill.o{background:#ffe2cc;color:#a53f00}
+.ribbon{position:absolute;top:10px;left:10px;z-index:2}
+.heart{position:absolute;top:8px;right:8px;z-index:2;width:36px;height:36px;border-radius:50%;border:2px solid var(--ink);background:#fff;cursor:pointer;font-size:1.1rem}
+.heart.on{background:var(--red);color:#fff}
+select,input[type=text],input[type=email],input[type=tel],input[type=password],input[type=number],textarea{border:2px solid var(--line);border-radius:12px;padding:8px 12px;background:#fff;width:100%}
+select{width:auto}
+label{font-weight:600;font-size:.9rem;display:block;margin-bottom:3px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.fg .full{grid-column:1/-1}
+.box{background:var(--paper);border:2px solid var(--ink);border-radius:24px;padding:20px;box-shadow:5px 5px 0 var(--line)}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.cat{border:3px solid var(--ink);border-radius:30px;padding:22px;display:flex;gap:12px;align-items:center;text-decoration:none;transition:transform .2s}
+.cat:hover{transform:rotate(-1deg) scale(1.02)}
+.cat svg{width:120px;flex:none}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.feat .box{padding:16px}.feat .n{width:44px;height:44px;border-radius:50%;background:var(--mustard);display:grid;place-items:center;font-size:1.4rem;margin-bottom:8px;border:2px solid var(--ink)}
+.offer{border:3px dashed var(--orange);border-radius:22px;padding:16px;background:#fff;display:flex;flex-direction:column;gap:6px}
+.offer b{font-family:var(--fd);font-weight:400;font-size:1.5rem;color:var(--orange)}
+.news{background:var(--green);color:#fff;border:3px solid var(--ink);border-radius:30px;padding:26px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.news form{display:flex;gap:8px;flex:1;min-width:240px}
+.crumb{font-size:.88rem;color:var(--muted);margin:14px 0}
+.crumb a{text-decoration:none;font-weight:600}
+.pd{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:760px){.pd{grid-template-columns:1fr}}
+.pd .pic{background:var(--mustard);border:3px solid var(--ink);border-radius:30px;display:grid;place-items:center;padding:20px;box-shadow:6px 6px 0 var(--green)}
+.pd .pic svg,.pd .pic img{max-height:340px;width:auto;max-width:100%}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:2px solid var(--ink);background:#fff;border-radius:99px;padding:5px 14px;font-weight:700;cursor:pointer}
+.chip.on{background:var(--ink);color:#fff}
+.qty{display:inline-flex;align-items:center;border:2px solid var(--ink);border-radius:99px;background:#fff;overflow:hidden}
+.qty button{width:34px;height:34px;border:0;background:var(--mustard);font-weight:700;cursor:pointer;font-size:1.1rem}
+.qty span{min-width:36px;text-align:center;font-weight:700}
+.stars{color:var(--orange);letter-spacing:2px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle;font-size:.93rem}
+th{background:var(--cream);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+.tw{overflow-x:auto}
+.cartline{display:grid;grid-template-columns:70px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.cartline svg,.cartline img{height:70px;width:auto}
+.two{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:start}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.sum div{display:flex;justify-content:space-between;padding:4px 0}
+.sum .t{font-weight:700;font-size:1.2rem;border-top:2px solid var(--ink);margin-top:6px;padding-top:8px}
+.note{background:#fff3cf;border:2px dashed var(--mustard);border-radius:14px;padding:10px 14px;font-size:.88rem;margin:10px 0}
+.ok{color:#17602a;font-weight:700}.bad{color:var(--red);font-weight:700}
+details.faq{background:var(--paper);border:2px solid var(--ink);border-radius:16px;padding:12px 16px;margin-bottom:10px}
+details.faq summary{cursor:pointer;font-weight:700}
+.prose{max-width:760px}.prose h2{margin:22px 0 8px}.prose p,.prose li{margin-bottom:10px}.prose ul{padding-left:20px}
+.tl{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.tl span{padding:6px 12px;border-radius:99px;border:2px solid var(--line);font-weight:600;font-size:.85rem}
+.tl span.done{background:var(--green);color:#fff;border-color:var(--ink)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+footer{background:var(--ink);color:#f5e6c8;margin-top:36px;padding:32px 0 90px;border-top:6px solid var(--mustard)}
+footer .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:22px}
+footer a{display:block;text-decoration:none;padding:2px 0;color:#f5e6c8}footer a:hover{color:var(--mustard)}
+footer h3{color:var(--mustard);margin-bottom:8px}
+#wa{position:fixed;right:16px;bottom:16px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25D366;border:3px solid var(--ink);display:grid;place-items:center;box-shadow:0 5px 0 var(--ink);text-decoration:none}
+#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 20px;border-radius:99px;z-index:60;opacity:0;pointer-events:none;transition:opacity .25s;max-width:90vw;text-align:center}
+#toast.show{opacity:1}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:12px}.kpi b{font-family:var(--fd);font-weight:400;font-size:1.6rem;display:block}
+.bar2{height:10px;background:var(--orange);border-radius:99px;min-width:3px}
+.empty{text-align:center;padding:30px;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="promo" id="promo"></div>
+<header class="top"><div class="wrap bar">
+  <button class="ibtn" id="burger" data-act="menu" aria-label="Open menu">&#9776;</button>
+  <a class="logo" href="#home" aria-label="FLAVOUR-E-RASOI home">
+    <svg width="46" height="46" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#E5A100" stroke="#2B1A0E" stroke-width="3"/><path d="M12 32h40q-2 17-20 18T12 32z" fill="#fff" stroke="#2B1A0E" stroke-width="3"/><path d="M18 32q14-18 28 0z" fill="#F26A1B" stroke="#2B1A0E" stroke-width="2"/><path d="M40 14q8 2 8 10-6-2-8-10z" fill="#2E8B3E" stroke="#2B1A0E" stroke-width="2"/><path d="M24 12q-6 4-4 12 6-4 4-12z" fill="#C62818" stroke="#2B1A0E" stroke-width="2"/></svg>
+    <span><b>FLAVOUR-E-RASOI</b><small>Har Rasoi Ka Asli Swaad!</small></span>
+  </a>
+  <nav class="main" id="nav" aria-label="Main">
+    <a href="#home" data-r="home">Home</a><a href="#shop" data-r="shop">Shop</a><a href="#ground-spices" data-r="ground-spices">Ground</a><a href="#whole-spices" data-r="whole-spices">Whole</a><a href="#blog" data-r="blog">Blog</a><a href="#about" data-r="about">About</a><a href="#contact" data-r="contact">Contact</a><a href="#track" data-r="track">Track order</a>
+  </nav>
+  <div class="sbox"><input id="q" type="text" placeholder="Search spices, e.g. haldi" aria-label="Search spices" autocomplete="off"><div id="sug"></div></div>
+  <a class="ibtn" href="#account" aria-label="My account">&#128100;</a>
+  <a class="ibtn" href="#cart" aria-label="Shopping cart">&#128722;<span class="badge" id="cc">0</span></a>
+</div></header>
+<main id="app" class="wrap" tabindex="-1"></main>
+<footer><div class="wrap">
+  <div class="fgrid" id="foot"></div>
+  <p style="margin-top:22px;font-size:.85rem;opacity:.8" id="copy"></p>
+</div></footer>
+<a id="wa" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="32" height="32" viewBox="0 0 32 32"><path fill="#fff" d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3zm0 2.4A10.6 10.6 0 1 1 9.9 24.6l-.5-.3-3.8 1.2 1.2-3.7-.3-.5A10.6 10.6 0 0 1 16 5.4zm-4.2 5.3c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.100s1.400 3.600 1.600 3.900c.2.2 2.700 4.200 6.600 5.700 3.200 1.300 3.900 1 4.600.9.700-.1 2.300-.9 2.600-1.800.3-.9.3-1.700.2-1.800-.1-.2-.4-.3-.8-.5s-2.300-1.100-2.600-1.300c-.4-.1-.6-.2-.9.200-.3.400-1 1.300-1.200 1.500-.2.300-.4.300-.8.100-.4-.2-1.600-.6-3.100-1.900-1.100-1-1.900-2.300-2.100-2.700-.2-.4 0-.6.200-.8l.6-.7c.2-.2.200-.4.400-.6.100-.3.100-.5 0-.7l-1.200-3c-.3-.7-.6-.6-.9-.6z"/></svg></a>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+/* ================= Config (editable in Admin > Settings) ================= */
+const CFG0={wa:'919999999999',phone:'+91 99999 99999',email:'hello@yourdomain.in',address:'Shop No. 00, Your Street, Your Area',city:'Your City',state:'Your State',pin:'000000',
+fb:'https://www.facebook.com/',ig:'https://www.instagram.com/',x:'https://x.com/',gbp:'https://business.google.com/',domain:'https://www.yourdomain.in',gaId:'',
+freeAbove:499,shipFee:49,prefixes:'',adminPass:'admin123',promo:'Free delivery on orders above ₹499 · Use code WELCOME10 for 10% off your first order',grievName:'[Grievance Officer name]'};
+const SIZES=[100,200,500,1000];
+const sz=g=>g>=1000?'1 kg':g+' g';
+const SPICE={tp:['#E8A400','#B97F00'],cp:['#CDB872','#A08C48'],rc:['#C62818','#8E150C'],jp:['#9A6B3A','#6F4A22']};
+const PD0=[
+{id:'turmeric-powder',cat:'ground',name:'Turmeric Powder',hi:'Haldi',kind:'tp',color:'#E8A400',prices:{100:40,200:75,500:175,1000:330},stock:120,sold:0,best:1,feat:1,isnew:0,
+desc:'Bright golden haldi powder with a warm, earthy aroma. A kitchen staple for dal, sabzi, rice and curries.',
+det:'Ground turmeric (haldi). Use ½ to 1 tsp for a family-size curry. Add early in cooking in hot oil to bring out colour and aroma.',stor:'Keep in an airtight, dry container away from sunlight and moisture. Use a dry spoon.'},
+{id:'coriander-powder',cat:'ground',name:'Coriander Powder',hi:'Dhaniya',kind:'cp',color:'#B7A04D',prices:{100:30,200:55,500:130,1000:245},stock:120,sold:0,best:1,feat:0,isnew:0,
+desc:'Mild, citrusy dhaniya powder that gives body and fragrance to gravies, chutneys and masala blends.',
+det:'Ground coriander seeds (dhaniya). Works as a base for most North and South Indian gravies and dry sabzis.',stor:'Store airtight in a cool, dry place. Close the pack tightly after every use.'},
+{id:'red-chilli-powder',cat:'ground',name:'Red Chilli Powder',hi:'Lal Mirch',kind:'rc',color:'#C62818',prices:{100:55,200:105,500:250,1000:480},stock:90,sold:0,best:1,feat:1,isnew:0,
+desc:'Vibrant lal mirch powder for colour and heat. Add a little at a time to match your spice level.',
+det:'Ground red chillies (lal mirch). Heat varies by crop, so start with ¼ tsp per serving and adjust.',stor:'Store airtight away from heat and humidity. Keep the spoon dry.'},
+{id:'cumin-powder',cat:'ground',name:'Cumin Powder',hi:'Jeera Powder',kind:'jp',color:'#8A5E30',prices:{100:60,200:115,500:270,1000:520},stock:90,sold:0,best:0,feat:1,isnew:1,
+desc:'Roasty, nutty jeera powder for raita, chaas, chaat masala, dal tadka and everyday cooking.',
+det:'Ground cumin (jeera). Sprinkle over raita and chaat, or add to gravies in the final minutes.',stor:'Keep airtight in a cool, dark cupboard. Avoid steam from the stove.'},
+{id:'whole-turmeric',cat:'whole',name:'Whole Turmeric',hi:'Sabut Haldi',kind:'tp',whole:1,color:'#D98A00',prices:{100:45,200:85,500:200,1000:380},stock:60,sold:0,best:0,feat:0,isnew:1,
+desc:'Dried haldi fingers for grinding at home, pickles and traditional recipes.',
+det:'Whole dried turmeric rhizomes. Grind in a spice mill for fresh powder, or grate for pickles.',stor:'Store in a dry airtight jar. Keep away from damp and direct sunlight.'},
+{id:'whole-coriander-seeds',cat:'whole',name:'Whole Coriander Seeds',hi:'Sabut Dhaniya',kind:'cp',whole:1,color:'#B7A04D',prices:{100:30,200:55,500:125,1000:235},stock:80,sold:0,best:0,feat:0,isnew:1,
+desc:'Whole dhaniya seeds with a fresh, lemony aroma. Dry roast before grinding or use in tempering.',
+det:'Whole coriander seeds. Dry roast for 1 to 2 minutes until fragrant, then grind or crush.',stor:'Airtight container, cool and dry place.'},
+{id:'whole-red-chillies',cat:'whole',name:'Whole Red Chillies',hi:'Sabut Lal Mirch',kind:'rc',whole:1,color:'#C62818',prices:{100:60,200:115,500:270,1000:520},stock:70,sold:0,best:1,feat:0,isnew:0,
+desc:'Dried red chillies for tadka, pickles, chutneys and fiery curries.',
+det:'Whole dried red chillies. Temper in hot oil or ghee for a few seconds. Remove seeds for less heat.',stor:'Keep in an airtight jar, away from moisture.'},
+{id:'whole-cumin-seeds',cat:'whole',name:'Whole Cumin Seeds',hi:'Sabut Jeera',kind:'jp',whole:1,color:'#8A5E30',prices:{100:65,200:125,500:290,1000:560},stock:80,sold:0,best:1,feat:1,isnew:0,
+desc:'Aromatic jeera seeds for the classic tadka that starts so many Indian dishes.',
+det:'Whole cumin seeds. Splutter in hot oil or ghee until they turn a shade darker and smell nutty.',stor:'Store airtight in a cool, dry cupboard.'}
+];
+const COUP0=[{code:'WELCOME10',type:'pct',val:10,min:0,on:1},{code:'FESTIVE50',type:'flat',val:50,min:399,on:1}];
+const STAT=['Placed','Confirmed','Packed','Shipped','Out for delivery','Delivered'];
+const BLOG=[
+{id:'benefits-and-uses-of-turmeric',t:'Benefits and Uses of Turmeric',d:'How haldi is used in Indian kitchens, from tadka to haldi doodh.',b:['Turmeric, or haldi, is the golden spice behind the colour of most Indian curries. Its flavour is earthy, a little bitter and warm, which is why it is usually cooked in oil first.','In everyday cooking it goes into dal, sabzi, rice and pickles. Many homes also stir it into warm milk. Curcumin is the compound that gives turmeric its colour, and it is widely studied. Turmeric is a food ingredient here, so treat it as part of a balanced diet and not as medicine.','Tips: add it to hot oil for 10 seconds, not longer, so it does not turn bitter. A pinch of black pepper is a traditional pairing. Store it airtight and dry.']},
+{id:'how-to-choose-good-quality-spices',t:'How to Choose Good Quality Spices',d:'Colour, aroma and packaging: what to look for when you buy masala.',b:['Smell first. Good spices have a clear, strong aroma the moment you open the pack. A faint or dusty smell usually means the spice is old.','Look at colour. Turmeric should be a rich yellow, chilli powder a lively red, and coriander a soft green-brown. Dull, patchy colour is a warning sign.','Check the pack. Choose sealed, airtight packaging with a clear packing date and weight. Buy sizes you can finish in a few months, since ground spices lose aroma over time.']},
+{id:'whole-vs-ground-spices',t:'Difference Between Whole and Ground Spices',d:'When to buy khada masala and when pisa hua masala makes more sense.',b:['Whole spices keep their oils inside the seed, so they stay aromatic for longer. Roasting and grinding them at home gives the freshest flavour.','Ground spices save time and blend instantly into gravies. They lose aroma faster, so buy smaller packs and store them airtight.','A simple rule: keep whole jeera and dhaniya for tadkas and home blends, and keep ground haldi, mirch and dhaniya for daily cooking.']},
+{id:'traditional-indian-masala-recipes',t:'Traditional Indian Masala Recipes',d:'Three simple masala blends you can make at home.',b:['Basic garam masala idea: dry roast cumin, coriander seeds, black pepper, cloves, cinnamon and cardamom separately on low heat, cool, then grind. Proportions vary by family, so adjust to taste.','Chaat masala idea: roasted cumin powder, dried mango powder, black salt, a little chilli powder and a pinch of asafoetida.','Sambar-style masala idea: roasted coriander seeds, dried red chillies, fenugreek, chana dal and a little turmeric, ground fine. Roast each ingredient until fragrant but not dark.']},
+{id:'how-to-store-spices',t:'How to Store Spices and Maintain Freshness',d:'Keep your masala dabba aromatic for longer.',b:['Heat, light, air and moisture are the four enemies of spices. Store them in airtight jars in a cool cupboard, not above the stove.','Always use a dry spoon. A little steam or water in the jar can cause clumping and spoilage.','Transfer from the pouch to a small jar you use daily, and keep the rest sealed. Smell your spices every few months. If the aroma is gone, it is time to replace them.']}
+];
+const FAQ=[['How do I place an order?','Add spices to your cart and go to checkout. You can order with Cash on Delivery, or send the order to us on WhatsApp.'],['Which payment methods do you accept?','Cash on Delivery and WhatsApp-confirmed orders are available now. UPI, cards and net banking appear once the store owner connects a payment gateway such as Razorpay or Cashfree.'],['Do you deliver to my PIN code?','Use the PIN code checker on the cart, checkout or contact page.'],['How long does delivery take?','Delivery time depends on your location. The estimate is shown at checkout once the owner sets it in the Shipping Policy.'],['What if my pack arrives damaged?','Tell us within 48 hours with a photo. See the Return & Refund Policy.'],['Can I cancel my order?','Yes, before it is shipped. See the Cancellation Policy.'],['How should I store spices?','Airtight, dry, away from light and heat. The blog has a full guide.']];
+const POL={
+privacy:['Privacy Policy',[['Information we collect','Name, phone number, email, delivery address, order details and basic usage data such as pages visited. We do not store card or UPI credentials; payments are handled by the payment gateway.'],['How we use it','To process and deliver orders, send order updates, handle support and refunds, improve the website and, if you opt in, send offers.'],['Sharing','We share data only with delivery partners, payment providers and authorities where the law requires. We do not sell personal data.'],['Your rights','Under the Digital Personal Data Protection Act, 2023 you can ask to access, correct or erase your data and withdraw consent. Write to the contact details on the Grievance page.'],['Data protection and security','We use reasonable safeguards and keep data only as long as needed for orders, accounting and legal needs.'],['Cookies','See the Cookie Policy.']]],
+terms:['Terms & Conditions',[['Using this website','By using this site you agree to these terms. You must be able to enter a binding contract under Indian law.'],['Orders and pricing','Prices are in Indian Rupees and include applicable taxes unless stated. An order is accepted when we confirm it. We may cancel orders for stock or pricing errors and will refund any payment made.'],['Payments','See the Payment Policy.'],['Website misuse and fraud','Do not misuse the site, attempt unauthorised access, scrape data, or place fraudulent or false orders. We may block accounts and report fraudulent transactions to the authorities.'],['Intellectual property','The brand name, logo, images, text and design belong to FLAVOUR-E-RASOI. Do not copy or reuse them without written permission.'],['Limitation of liability','To the extent allowed by law, we are not liable for indirect or consequential loss. Our liability for any order is limited to the amount paid for it.'],['Governing law','Indian law applies. Courts at [your city] have jurisdiction, subject to your rights under the Consumer Protection Act, 2019.']]],
+shipping:['Shipping & Delivery Policy',[['Delivery areas','We deliver to PIN codes shown as serviceable by the PIN code checker.'],['Charges','Delivery is free above the free-delivery amount shown at checkout. Below it, a flat delivery fee applies.'],['Timelines','Orders are dispatched within [X] working days. Delivery usually takes [X to Y] working days depending on location.'],['Delivery delays','Weather, strikes or courier issues can cause delays. We will keep you updated and help trace your parcel.'],['Failed deliveries','If delivery fails after attempts, the parcel may return to us. Contact us to arrange re-delivery.']]],
+returns:['Return & Refund Policy',[['Damaged or incorrect products','Tell us within 48 hours of delivery with your order ID and clear photos of the pack and parcel. We will replace the product or refund you.'],['Eligibility','Food products that are opened, used or stored badly cannot be returned unless they are damaged, incorrect or not as described.'],['Refund timelines','Approved refunds go back to the original payment method within [5 to 7] working days. COD refunds are made by bank transfer or UPI.'],['How to claim','Use the grievance contact details or message us on WhatsApp.']]],
+cancellation:['Cancellation Policy',[['Before shipping','You can cancel an order any time before it is shipped. Contact us on WhatsApp or email with your order ID.'],['After shipping','Shipped orders cannot be cancelled. You may refuse delivery or follow the return policy if the product is damaged or incorrect.'],['Refunds','Prepaid orders cancelled before shipping are refunded to the original payment method within [5 to 7] working days.']]],
+'payment-policy':['Payment Policy',[['Payment methods','Cash on Delivery is available. Online methods (UPI, Google Pay, PhonePe, Paytm, cards and net banking) are offered once a payment gateway is connected on the live website.'],['Payment security','Online payments are processed by a PCI-DSS compliant gateway over HTTPS. We never see or store your card details.'],['Failed or duplicate payments','If money is debited but the order fails, it is auto-reversed by your bank or gateway, usually within 5 to 7 working days. Contact us with the transaction ID if not.'],['Fraudulent transactions','We may cancel suspicious orders and report them to the authorities.']]],
+disclaimer:['Disclaimer',[['General','Product images are for illustration. Colour, texture and aroma of natural spices can vary slightly between batches.'],['Health information','Blog content is general information about food and cooking. It is not medical advice. Consult a doctor for medical concerns, and check labels if you have food allergies.'],['External links','We are not responsible for the content of third-party websites.']]],
+cookies:['Cookie Policy',[['What we use','Essential storage to keep your cart and session working. If analytics is switched on by the owner, anonymous usage cookies are used to improve the website.'],['Your choices','You can clear or block cookies in your browser settings. The cart may not work without them.']]],
+grievance:['Contact & Grievance Redressal',[['Grievance Officer','Name: [Grievance Officer name]. Email and phone are listed in the footer and Contact page.'],['Timelines','As per the Consumer Protection (E-Commerce) Rules, 2020, we acknowledge a complaint within 48 hours and aim to resolve it within one month.'],['Other forums','You can also approach the National Consumer Helpline (1915) or file a complaint at the e-Daakhil portal.']]]
+};
+
+/* ================= State and storage ================= */
+const K=['cfg','products','orders','coupons','reviews','users','news','wish','recent','cart','sess'];
+const DEF={cfg:CFG0,products:PD0,orders:[],coupons:COUP0,reviews:[],users:[],news:[],wish:[],recent:[],cart:[],sess:null};
+const DB={};
+function load(){K.forEach(k=>{let v;try{v=JSON.parse(localStorage.getItem('fer_'+k))}catch(e){}DB[k]=v==null?JSON.parse(JSON.stringify(DEF[k])):v});DB.cfg=Object.assign({},CFG0,DB.cfg)}
+function save(k){try{localStorage.setItem('fer_'+k,JSON.stringify(DB[k]))}catch(e){}}
+load();
+const ST={route:'home',q:'',cat:'all',sort:'pop',coupon:null,size:{},qty:{},last:null,edit:null,atab:'dash',admin:false,acct:'login',sched:null};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+const P=id=>DB.products.find(p=>p.id===id);
+const minP=p=>Math.min(...SIZES.map(s=>p.prices[s]||1e9));
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('show'),2200)}
+
+/* ================= Art (inline SVG, no external images) ================= */
+function bowl(kind,whole){
+ const [c1,c2]=SPICE[kind];let top='';
+ if(!whole){top=`<path d="M34 84Q100 14 166 84Z" fill="${c1}" stroke="#2B1A0E" stroke-width="3"/><path d="M60 80Q100 44 140 80" fill="none" stroke="${c2}" stroke-width="3" opacity=".6"/>`}
+ else{
+  const pts=[[56,78],[78,66],[100,60],[122,66],[144,78],[67,88],[90,80],[112,80],[134,88],[100,72],[80,92],[120,92]];
+  top=pts.map(([x,y],i)=>{
+   if(kind==='tp')return `<rect x="${x-14}" y="${y-5}" width="28" height="11" rx="5.500" fill="${c1}" stroke="#2B1A0E" stroke-width="2" transform="rotate(${i*37%80-40} ${x} ${y})"/>`;
+   if(kind==='cp')return `<circle cx="${x}" cy="${y}" r="7" fill="${c1}" stroke="#2B1A0E" stroke-width="2"/><path d="M${x-4} ${y}H${x+4}" stroke="#2B1A0E" stroke-width="1.500"/>`;
+   if(kind==='rc')return `<path d="M${x-14} ${y+2}Q${x} ${y-12} ${x+14} ${y+4}Q${x} ${y-3} ${x-14} ${y+2}Z" fill="${c1}" stroke="#2B1A0E" stroke-width="2" transform="rotate(${i*29%60-30} ${x} ${y})"/>`;
+   return `<ellipse cx="${x}" cy="${y}" rx="9" ry="3.500" fill="${c1}" stroke="#2B1A0E" stroke-width="2" transform="rotate(${i*53%90-45} ${x} ${y})"/>`}).join('')}
+ return `<svg viewBox="0 0 200 160" role="img" aria-label="Bowl of spice">${top}<path d="M18 82H182Q176 144 100 148 24 144 18 82Z" fill="#fff" stroke="#2B1A0E" stroke-width="4"/><path d="M26 104H174" stroke="#F26A1B" stroke-width="5"/><path d="M34 118H166" stroke="#2E8B3E" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/></svg>`}
+function pouch(p){
+ const nm=p.name.split(' ');const l1=nm.slice(0,Math.ceil(nm.length/2)).join(' '),l2=nm.slice(Math.ceil(nm.length/2)).join(' ');
+ return `<svg viewBox="0 0 200 250" role="img" aria-label="${esc(p.name)} pack"><path d="M26 18H174L184 232H16Z" fill="${p.color}" stroke="#2B1A0E" stroke-width="4"/><path d="M26 18H174M26 28H174" stroke="#2B1A0E" stroke-width="2" stroke-dasharray="3 4"/><rect x="38" y="58" width="124" height="160" rx="18" fill="#FFF7E3" stroke="#2B1A0E" stroke-width="3"/><text x="100" y="80" text-anchor="middle" font-family="Rozha One,serif" font-size="11" fill="#2B1A0E">FLAVOUR-E-RASOI</text><svg x="62" y="86" width="76" height="60" viewBox="0 0 200 160">${bowl(p.kind,p.whole).replace(/<svg[^>]*>|<\/svg>/g,'')}</svg><text x="100" y="168" text-anchor="middle" font-family="Rozha One,serif" font-size="15" fill="#2B1A0E">${esc(l1)}</text><text x="100" y="185" text-anchor="middle" font-family="Rozha One,serif" font-size="15" fill="#2B1A0E">${esc(l2)}</text><text x="100" y="205" text-anchor="middle" font-family="Hind,sans-serif" font-weight="700" font-size="11" fill="#F26A1B">${esc(p.hi)}</text></svg>`}
+const art=p=>p.img?`<img src="${p.img}" alt="${esc(p.name)} pack">`:pouch(p);
+
+/* ================= Helpers ================= */
+const reviewsOf=id=>DB.reviews.filter(r=>r.pid===id);
+const avg=id=>{const r=reviewsOf(id);return r.length?r.reduce((a,b)=>a+b.rating,0)/r.length:0};
+const starsHTML=n=>'<span class="stars" aria-hidden="true">'+'★'.repeat(Math.round(n))+'☆'.repeat(5-Math.round(n))+'</span>';
+const waLink=t=>`https://wa.me/${DB.cfg.wa.replace(/\D/g,'')}?text=${encodeURIComponent(t)}`;
+function pinCheck(v){v=String(v).trim();if(!/^[1-9]\d{5}$/.test(v))return{ok:false,msg:'Enter a valid 6-digit PIN code.'};
+ const pre=DB.cfg.prefixes.split(',').map(s=>s.trim()).filter(Boolean);
+ if(pre.length&&!pre.some(x=>v.startsWith(x)))return{ok:false,msg:'Sorry, we do not deliver to '+v+' yet. Message us on WhatsApp and we will try to help.'};
+ return{ok:true,msg:'Good news! Delivery is available for '+v+'.'}}
+function cartCalc(){
+ let sub=0;const lines=DB.cart.map(c=>{const p=P(c.id);if(!p)return null;const u=p.prices[c.size];sub+=u*c.qty;return{c,p,u,tot:u*c.qty}}).filter(Boolean);
+ let disc=0;const cp=ST.coupon&&DB.coupons.find(x=>x.code===ST.coupon&&x.on);
+ if(cp&&sub>=cp.min)disc=cp.type==='pct'?Math.round(sub*cp.val/100):Math.min(cp.val,sub);else if(cp&&sub<cp.min){ST.coupon=null}
+ const ship=!sub?0:(sub-disc>=DB.cfg.freeAbove?0:DB.cfg.shipFee);
+ return{lines,sub,disc,ship,total:sub-disc+ship}}
+function addCart(id,size,qty){const f=DB.cart.find(c=>c.id===id&&c.size===size);const p=P(id);
+ if(!p||p.stock<=0){toast('Sorry, out of stock');return false}
+ if(f)f.qty=Math.min(f.qty+qty,99);else DB.cart.push({id,size,qty});save('cart');chrome();return true}
+function chrome(){$('#cc').textContent=DB.cart.reduce((a,c)=>a+c.qty,0);
+ const c=DB.cfg;$('#promo').textContent=c.promo;$('#promo').style.display=c.promo?'':'none';$('#wa').href=waLink('Hello FLAVOUR-E-RASOI, I would like to enquire about your spices.');
+ document.querySelectorAll('nav.main a').forEach(a=>a.classList.toggle('on',a.dataset.r===ST.route||(a.dataset.r==='shop'&&ST.route.startsWith('p-'))));
+ $('#foot').innerHTML=`<div><h3>FLAVOUR-E-RASOI</h3><p>Bringing Authentic Flavours to Every Kitchen!</p><p style="margin-top:8px">${esc(c.address)}, ${esc(c.city)}, ${esc(c.state)} ${esc(c.pin)}</p><p>${esc(c.phone)}<br>${esc(c.email)}</p></div>
+ <div><h3>Shop</h3><a href="#shop">All spices</a><a href="#ground-spices">Ground spices</a><a href="#whole-spices">Whole spices</a><a href="#cart">Cart</a><a href="#track">Track my order</a><a href="#account">My account</a></div>
+ <div><h3>Help</h3><a href="#faqs">FAQs</a><a href="#blog">Blog</a><a href="#about">About us</a><a href="#contact">Contact us</a><a href="#grievance">Grievance redressal</a></div>
+ <div><h3>Policies</h3><a href="#terms">Terms &amp; Conditions</a><a href="#privacy">Privacy Policy</a><a href="#shipping">Shipping Policy</a><a href="#returns">Return &amp; Refund</a><a href="#cancellation">Cancellation</a><a href="#payment-policy">Payment</a><a href="#disclaimer">Disclaimer</a><a href="#cookies">Cookies</a></div>
+ <div><h3>Follow us</h3><a href="${esc(c.ig)}" target="_blank" rel="noopener">Instagram</a><a href="${esc(c.fb)}" target="_blank" rel="noopener">Facebook</a><a href="${esc(c.x)}" target="_blank" rel="noopener">Twitter / X</a><a href="${esc(c.gbp)}" target="_blank" rel="noopener">Google Business Profile</a><a href="#admin">Owner login</a></div>`;
+ $('#copy').textContent='© '+new Date().getFullYear()+' FLAVOUR-E-RASOI. Har Rasoi Ka Asli Swaad! Cash on Delivery and WhatsApp orders available.'}
+
+/* ================= SEO ================= */
+function seo(title,desc,extra){
+ document.title=title;let m=document.querySelector('meta[name=description]');if(m)m.content=desc;
+ const c=DB.cfg;const crumbs=[['Home','#home']].concat(extra&&extra.crumbs||[]);
+ const org={'@context':'https://schema.org','@graph':[
+  {'@type':'Organization',name:'FLAVOUR-E-RASOI',url:c.domain,slogan:'Bringing Authentic Flavours to Every Kitchen!',sameAs:[c.fb,c.ig,c.x,c.gbp],contactPoint:{'@type':'ContactPoint',telephone:c.phone,email:c.email,contactType:'customer service'}},
+  {'@type':'LocalBusiness',name:'FLAVOUR-E-RASOI',telephone:c.phone,email:c.email,address:{'@type':'PostalAddress',streetAddress:c.address,addressLocality:c.city,addressRegion:c.state,postalCode:c.pin,addressCountry:'IN'}},
+  {'@type':'BreadcrumbList',itemListElement:crumbs.map((x,i)=>({'@type':'ListItem',position:i+1,name:x[0],item:c.domain+'/'+x[1]}))}]};
+ if(extra&&extra.product){const p=extra.product,n=reviewsOf(p.id).length;org['@graph'].push({'@type':'Product',name:p.name,description:p.desc,brand:{'@type':'Brand',name:'FLAVOUR-E-RASOI'},offers:{'@type':'AggregateOffer',priceCurrency:'INR',lowPrice:minP(p),highPrice:Math.max(...SIZES.map(s=>p.prices[s]||0)),availability:p.stock>0?'https://schema.org/InStock':'https://schema.org/OutOfStock'}});
+  if(n)org['@graph'][org['@graph'].length-1].aggregateRating={'@type':'AggregateRating',ratingValue:avg(p.id).toFixed(1),reviewCount:n}}
+ let s=document.getElementById('ld');if(!s){s=document.createElement('script');s.type='application/ld+json';s.id='ld';document.head.appendChild(s)}s.textContent=JSON.stringify(org);
+ if(c.gaId&&!window.__ga){window.__ga=1;const g=document.createElement('script');g.async=1;g.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(c.gaId);document.head.appendChild(g);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',c.gaId)}
+ return `<nav class="crumb" aria-label="Breadcrumb">${crumbs.map((x,i)=>i<crumbs.length-1?`<a href="${x[1]}">${esc(x[0])}</a> › `:`<span>${esc(x[0])}</span>`).join('')}</nav>`}
+
+/* ================= Components ================= */
+function card(p){
+ const sel=ST.size[p.id]||100,r=reviewsOf(p.id).length;
+ return `<article class="card"><div class="ribbon">${p.best?'<span class="pill">Best seller</span>':p.isnew?'<span class="pill g">New</span>':''}</div>
+ <button class="heart ${DB.wish.includes(p.id)?'on':''}" data-act="wish" data-id="${p.id}" aria-label="Add ${esc(p.name)} to wishlist">♥</button>
+ <a class="im" href="#p-${p.id}" aria-label="${esc(p.name)} details">${art(p)}</a>
+ <div class="bd"><div><span class="hi">${esc(p.hi)}</span><h3><a href="#p-${p.id}">${esc(p.name)}</a></h3></div>
+ <div class="row">${r?starsHTML(avg(p.id))+'<small>('+r+')</small>':'<small style="color:var(--muted)">No reviews yet</small>'}</div>
+ <div class="row"><span class="price" data-pr="${p.id}">${inr(p.prices[sel])}</span><span class="sp"></span>${p.stock>0?'<span class="pill g">In stock</span>':'<span class="pill r">Out of stock</span>'}</div>
+ <div class="row"><select data-act="cardsize" data-id="${p.id}" aria-label="Pack size">${SIZES.map(s=>`<option value="${s}" ${s===sel?'selected':''}>${sz(s)}</option>`).join('')}</select><button class="btn sm sp" data-act="add" data-id="${p.id}" ${p.stock>0?'':'disabled'}>Add to cart</button></div></div></article>`}
+const grid=a=>a.length?`<div class="grid">${a.map(card).join('')}</div>`:'<div class="empty">No spices found. Try another search.</div>';
+const rev=(r)=>`<div class="box" style="padding:14px"><div class="row">${starsHTML(r.rating)}<b>${esc(r.name)}</b><span class="sp"></span><small>${new Date(r.date).toLocaleDateString('en-IN')}</small></div><p>${esc(r.text)}</p>${r.pid?`<small style="color:var(--muted)">on ${esc((P(r.pid)||{}).name||'')}</small>`:''}</div>`;
+const pinBox=(id)=>`<form data-form="pin" class="row"><input type="text" inputmode="numeric" maxlength="6" placeholder="Enter PIN code" id="${id}" style="max-width:170px" aria-label="PIN code"><button class="btn sm y" type="submit">Check delivery</button><span class="pinres" role="status"></span></form>`;
+
+/* ================= Pages ================= */
+const V={};
+V.home=()=>{
+ const s=seo('Buy Indian Spices Online | FLAVOUR-E-RASOI','Buy Indian spices online in India: pure turmeric powder, coriander powder, red chilli powder, cumin and whole khada masala. Order with COD or WhatsApp.');
+ const best=DB.products.filter(p=>p.best).slice(0,4),feat=DB.products.filter(p=>p.feat||p.isnew).slice(0,4),rv=DB.reviews.slice(-3).reverse();
+ return `<section class="hero"><div class="wrap" style="padding:0"><div><span class="tag">Bringing Authentic Flavours to Every Kitchen!</span><h1>Add More Flavour, <em>Add More Happiness!</em></h1><p>FLAVOUR-E-RASOI brings you Indian spices, ground and whole, in colourful packs made for everyday cooking. Order in a few taps from your phone.</p>
+ <div class="cta"><a class="btn" href="#shop">Shop Now</a><a class="btn g" href="${waLink('Hello FLAVOUR-E-RASOI, I want to order spices.')}" target="_blank" rel="noopener">Order on WhatsApp</a><a class="btn w" href="#ground-spices">Explore Our Spices</a></div></div>
+ <div class="heroart">${bowl('tp')}${bowl('rc')}${bowl('cp',1)}${bowl('jp',1)}</div></div></section>
+ <div class="rangoli" aria-hidden="true"></div>
+ <section class="s"><div class="sh"><div><h2>Explore Our Spices</h2><p>Pisa hua masala for everyday cooking, khada masala for fresh tadka.</p></div></div>
+ <div class="cats"><a class="cat" href="#ground-spices" style="background:var(--mustard)">${bowl('tp')}<div><h3>Ground Spices</h3><p>Pisa Hua Masala: haldi, dhaniya, lal mirch, jeera</p><span class="btn sm w" style="margin-top:8px">Shop ground</span></div></a>
+ <a class="cat" href="#whole-spices" style="background:#bfe6c5">${bowl('rc',1)}<div><h3>Whole Spices</h3><p>Khada Masala: sabut haldi, dhaniya, mirch, jeera</p><span class="btn sm w" style="margin-top:8px">Shop whole</span></div></a></div></section>
+ <section class="s"><div class="sh"><div><h2>Best Sellers</h2><p>Demo catalogue: prices and stock are placeholders until you set yours in Admin.</p></div><a class="btn sm y" href="#shop">View all</a></div>${grid(best)}</section>
+ <section class="s"><div class="sh"><h2>Featured &amp; Special Offers</h2></div><div class="cats" style="margin-bottom:18px">${DB.coupons.filter(c=>c.on).map(c=>`<div class="offer"><span class="pill o">Festive offer</span><b>${c.type==='pct'?c.val+'% OFF':inr(c.val)+' OFF'}</b><span>Use code <strong>${esc(c.code)}</strong>${c.min?' on orders above '+inr(c.min):''}</span></div>`).join('')}</div>${grid(feat)}</section>
+ <section class="s"><div class="sh"><h2>Why Choose FLAVOUR-E-RASOI</h2></div><div class="feat">
+ ${[['🌶️','Authentic flavour','Classic Indian taste, the way your kitchen expects it.'],['🧺','Carefully selected','Spices chosen for colour, aroma and taste.'],['⚙️','Quality-focused processing','We care about clean, careful handling from sourcing to packing.'],['🌿','Freshness and aroma','Sealed packs to help keep the aroma in.'],['🎁','Traditional taste, modern packs','Colourful, easy-to-store packaging.'],['💬','Easy ordering','Order on the site or just send us a WhatsApp.']].map(f=>`<div class="box"><div class="n">${f[0]}</div><h3>${f[1]}</h3><p>${f[2]}</p></div>`).join('')}</div></section>
+ <section class="s"><div class="sh"><div><h2>What Customers Say</h2><p>Reviews appear here when customers post them on product pages.</p></div></div>
+ ${rv.length?`<div class="cats">${rv.map(rev).join('')}</div>`:`<div class="box empty">No reviews yet. Be the first to <a href="#shop"><b>review a spice</b></a>.</div>`}</section>
+ <section class="s"><div class="box"><div class="sh"><h2>Do we deliver to you?</h2></div>${pinBox('pin1')}</div></section>
+ <section class="s">${newsHTML()}</section>
+ <section class="s" style="text-align:center"><h2 style="color:var(--orange)">FLAVOUR-E-RASOI – Har Rasoi Ka Asli Swaad!</h2><p>You are one click away from bringing authentic Indian flavours into your kitchen.</p></section>`};
+const newsHTML=()=>`<div class="news"><div><h2>Get offers in your inbox</h2><p>Recipes, festive offers and new arrivals.</p></div><form data-form="news"><input type="email" id="nm" placeholder="Your email" required aria-label="Email for newsletter"><button class="btn y" type="submit">Subscribe</button></form></div>`;
+
+function listPage(title,desc,cat,crumb){
+ const c=seo(title,desc,{crumbs:crumb});
+ let a=DB.products.filter(p=>cat==='all'||p.cat===cat);
+ if(ST.q){const q=ST.q.toLowerCase();a=a.filter(p=>(p.name+' '+p.hi+' '+p.desc).toLowerCase().includes(q))}
+ a.sort((x,y)=>ST.sort==='lo'?minP(x)-minP(y):ST.sort==='hi'?minP(y)-minP(x):ST.sort==='az'?x.name.localeCompare(y.name):(y.best-x.best)||(y.sold-x.sold));
+ return c+`<div class="sh"><div><h1>${esc(crumb[crumb.length-1][0])}</h1>${ST.q?`<p>Results for “${esc(ST.q)}” <a href="#" data-act="clearq"><b>clear</b></a></p>`:''}</div>
+ <div class="row"><div class="chips">${[['all','All','shop'],['ground','Ground','ground-spices'],['whole','Whole','whole-spices']].map(x=>`<a class="chip ${cat===x[0]?'on':''}" href="#${x[2]}" style="text-decoration:none">${x[1]}</a>`).join('')}</div>
+ <select data-act="sort" aria-label="Sort by"><option value="pop" ${ST.sort==='pop'?'selected':''}>Popularity</option><option value="lo" ${ST.sort==='lo'?'selected':''}>Price: low to high</option><option value="hi" ${ST.sort==='hi'?'selected':''}>Price: high to low</option><option value="az" ${ST.sort==='az'?'selected':''}>Name A to Z</option></select></div></div>${grid(a)}
+ ${cat==='all'?'':''}<section class="s">${DB.recent.length?`<h2 style="margin-bottom:12px">Recently viewed</h2>${grid(DB.recent.map(P).filter(Boolean).slice(0,4))}`:''}</section>`}
+V.shop=()=>listPage('Shop All Indian Spices Online | FLAVOUR-E-RASOI','Shop ground and whole Indian spices online: haldi, dhaniya, lal mirch, jeera and more.','all',[['Shop','#shop']]);
+V['ground-spices']=()=>listPage('Fresh Ground Spices Online | Pisa Hua Masala','Buy fresh ground spices online: turmeric powder, coriander powder, red chilli powder and cumin powder.','ground',[['Shop','#shop'],['Ground Spices','#ground-spices']]);
+V['whole-spices']=()=>listPage('Whole Indian Spices Online | Khada Masala','Buy whole Indian spices online: whole turmeric, coriander seeds, red chillies and cumin seeds.','whole',[['Shop','#shop'],['Whole Spices','#whole-spices']]);
+
+function product(id){
+ const p=P(id);if(!p)return notFound();
+ DB.recent=[id].concat(DB.recent.filter(x=>x!==id)).slice(0,8);save('recent');
+ const c=seo(p.name+' ('+p.hi+') Online | FLAVOUR-E-RASOI',p.desc,{product:p,crumbs:[['Shop','#shop'],[p.cat==='ground'?'Ground Spices':'Whole Spices','#'+(p.cat==='ground'?'ground':'whole')+'-spices'],[p.name,'#p-'+id]]});
+ const s=ST.size[id]||100,q=ST.qty[id]||1,rs=reviewsOf(id);
+ return c+`<div class="pd"><div class="pic">${art(p)}</div><div style="display:flex;flex-direction:column;gap:12px"><span class="hi">${esc(p.hi)}</span><h1>${esc(p.name)}</h1>
+ <div class="row">${rs.length?starsHTML(avg(id))+' <small>'+avg(id).toFixed(1)+' ('+rs.length+' reviews)</small>':'<small>No reviews yet</small>'}</div>
+ <div class="price" style="font-size:1.8rem" id="ppr">${inr(p.prices[s]*q)}</div>
+ <div><label>Pack size</label><div class="chips">${SIZES.map(z=>`<button class="chip ${z===s?'on':''}" data-act="psize" data-id="${id}" data-v="${z}">${sz(z)} · ${inr(p.prices[z])}</button>`).join('')}</div></div>
+ <div class="row"><label style="margin:0">Quantity</label><div class="qty"><button data-act="pq" data-id="${id}" data-v="-1" aria-label="Less">−</button><span>${q}</span><button data-act="pq" data-id="${id}" data-v="1" aria-label="More">+</button></div>
+ ${p.stock>0?`<span class="pill g">In stock${p.stock<15?' · only '+p.stock+' left':''}</span>`:'<span class="pill r">Out of stock</span>'}</div>
+ <div class="row"><button class="btn" data-act="padd" data-id="${id}" ${p.stock>0?'':'disabled'}>Add to Cart</button><button class="btn g" data-act="buy" data-id="${id}" ${p.stock>0?'':'disabled'}>Buy Now</button><button class="btn w" data-act="wish" data-id="${id}">${DB.wish.includes(id)?'♥ Wishlisted':'♡ Wishlist'}</button></div>
+ <a class="btn y sm" style="align-self:flex-start" href="${waLink('Hello, I want to enquire about '+p.name+' ('+sz(s)+').')}" target="_blank" rel="noopener">Ask about this on WhatsApp</a>
+ <div class="box" style="padding:14px"><b>Check delivery</b>${pinBox('pin2')}</div></div></div>
+ <section class="s"><div class="cats"><div class="box"><h3>About this spice</h3><p>${esc(p.desc)}</p></div><div class="box"><h3>Product information</h3><p>${esc(p.det)}</p></div><div class="box"><h3>Storage instructions</h3><p>${esc(p.stor)}</p></div></div></section>
+ <section class="s"><h2 style="margin-bottom:12px">Customer reviews</h2><div class="two"><div style="display:grid;gap:12px">${rs.length?rs.map(rev).join(''):'<div class="box empty">No reviews yet. Share yours.</div>'}</div>
+ <form class="box" data-form="review" data-id="${id}"><h3>Write a review</h3><div style="display:grid;gap:10px;margin-top:8px"><div><label for="rn">Your name</label><input type="text" id="rn" required></div><div><label for="rr">Rating</label><select id="rr"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></div><div><label for="rt">Your review</label><textarea id="rt" rows="3" required></textarea></div><button class="btn sm" type="submit">Post review</button></div></form></div></section>
+ <section class="s"><h2 style="margin-bottom:12px">You may also like</h2>${grid(DB.products.filter(x=>x.id!==id&&x.cat===p.cat).slice(0,4))}</section>`}
+
+V.cart=()=>{const c=seo('Shopping Cart | FLAVOUR-E-RASOI','Review your spices and checkout.',{crumbs:[['Cart','#cart']]});const t=cartCalc();
+ if(!t.lines.length)return c+`<div class="box empty"><h2>Your cart is empty</h2><p>Add some flavour first.</p><a class="btn" href="#shop" style="margin-top:12px">Shop Now</a></div>`;
+ return c+`<h1>Shopping Cart</h1><div class="two" style="margin-top:14px"><div class="box">${t.lines.map(l=>`<div class="cartline"><a href="#p-${l.p.id}">${art(l.p)}</a><div><b>${esc(l.p.name)}</b><br><small>${sz(l.c.size)} · ${inr(l.u)} each</small><br><div class="qty" style="margin-top:6px"><button data-act="cq" data-id="${l.p.id}" data-s="${l.c.size}" data-v="-1" aria-label="Less">−</button><span>${l.c.qty}</span><button data-act="cq" data-id="${l.p.id}" data-s="${l.c.size}" data-v="1" aria-label="More">+</button></div></div><div style="text-align:right"><b>${inr(l.tot)}</b><br><button class="btn sm w" data-act="rm" data-id="${l.p.id}" data-s="${l.c.size}">Remove</button></div></div>`).join('')}</div>
+ <div class="box sum"><h3>Order summary</h3>${sumHTML(t)}<form data-form="coupon" class="row" style="margin:10px 0"><input type="text" id="cpn" placeholder="Coupon code" style="flex:1;min-width:100px" value="${esc(ST.coupon||'')}" aria-label="Coupon code"><button class="btn sm y" type="submit">Apply</button></form>
+ <a class="btn" style="width:100%" href="#checkout">Proceed to Checkout</a></div></div>`};
+const sumHTML=t=>`<div><span>Subtotal</span><span>${inr(t.sub)}</span></div>${t.disc?`<div><span>Discount (${esc(ST.coupon)})</span><span class="ok">−${inr(t.disc)}</span></div>`:''}<div><span>Delivery</span><span>${t.ship?inr(t.ship):'FREE'}</span></div>${t.ship?`<small>Add ${inr(DB.cfg.freeAbove-(t.sub-t.disc))} more for free delivery</small>`:''}<div class="t"><span>Total</span><span>${inr(t.total)}</span></div>`;
+
+V.checkout=()=>{const c=seo('Checkout | FLAVOUR-E-RASOI','Secure checkout.',{crumbs:[['Cart','#cart'],['Checkout','#checkout']]});const t=cartCalc();
+ if(!t.lines.length)return c+'<div class="box empty"><h2>Nothing to checkout</h2><a class="btn" href="#shop">Shop Now</a></div>';
+ const u=DB.users.find(x=>x.email===DB.sess)||{};
+ return c+`<h1>Checkout</h1><p>${u.email?'':'Checking out as guest. '}<a href="#account"><b>${u.email?'Signed in as '+esc(u.name):'Log in or register'}</b></a></p>
+ <form data-form="checkout" class="two" style="margin-top:14px"><div class="box"><h3>Billing and shipping address</h3><div class="fg" style="margin-top:10px">
+ <div><label for="cn">Full name</label><input type="text" id="cn" required value="${esc(u.name||'')}"></div><div><label for="cp">Mobile number</label><input type="tel" id="cp" required pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit mobile" value="${esc(u.phone||'')}"></div>
+ <div class="full"><label for="ce">Email (optional)</label><input type="email" id="ce" value="${esc(u.email||'')}"></div><div class="full"><label for="ca">Address</label><textarea id="ca" rows="2" required></textarea></div>
+ <div><label for="cc2">City</label><input type="text" id="cc2" required></div><div><label for="cs">State</label><input type="text" id="cs" required></div><div><label for="cz">PIN code</label><input type="text" id="cz" inputmode="numeric" maxlength="6" required></div></div>
+ <h3 style="margin-top:18px">Payment</h3><div style="display:grid;gap:8px;margin-top:8px">
+ <label class="row" style="font-weight:700"><input type="radio" name="pay" value="COD" checked> Cash on Delivery (COD)</label>
+ <label class="row" style="font-weight:700"><input type="radio" name="pay" value="WhatsApp"> Confirm on WhatsApp and pay by UPI after confirmation</label>
+ <label class="row" style="opacity:.55"><input type="radio" disabled> UPI · Google Pay · PhonePe · Paytm · Cards · Net Banking (needs a payment gateway on the live site)</label></div>
+ <label class="row" style="margin-top:14px"><input type="checkbox" id="agree" required> <span>I agree to the <a href="#terms"><b>Terms &amp; Conditions</b></a> and <a href="#privacy"><b>Privacy Policy</b></a>.</span></label></div>
+ <div class="box sum"><h3>Order summary</h3>${t.lines.map(l=>`<div><span>${esc(l.p.name)} ${sz(l.c.size)} × ${l.c.qty}</span><span>${inr(l.tot)}</span></div>`).join('')}<hr style="border:0;border-top:1px solid var(--line);margin:6px 0">${sumHTML(t)}<button class="btn" type="submit" style="width:100%;margin-top:12px">Place Order</button></div></form>`};
+V.done=()=>{const o=ST.last;if(!o)return V.track();seo('Order confirmed | FLAVOUR-E-RASOI','Your order is confirmed.');
+ const msg=`Hello FLAVOUR-E-RASOI! New order ${o.id}\n`+o.items.map(i=>`• ${i.name} ${sz(i.size)} × ${i.qty} = ${inr(i.u*i.qty)}`).join('\n')+`\nTotal: ${inr(o.total)} (${o.method})\nName: ${o.name}\nPhone: ${o.phone}\nAddress: ${o.addr}, ${o.city}, ${o.state} ${o.pin}`;
+ return `<div class="box" style="text-align:center;margin-top:20px"><div style="font-size:3rem">🎉</div><h1>Order placed!</h1><p>Your order ID is <b>${esc(o.id)}</b>. Total ${inr(o.total)} · ${esc(o.method)}.</p><div class="note">Send the order to us on WhatsApp so we can confirm it right away. Keep your order ID and mobile number to track it.</div>
+ <div class="cta" style="justify-content:center"><a class="btn g" href="${waLink(msg)}" target="_blank" rel="noopener">Send order on WhatsApp</a><a class="btn y" href="#track">Track my order</a><a class="btn w" href="#shop">Continue shopping</a></div></div>`};
+
+V.track=()=>{const c=seo('Track My Order | FLAVOUR-E-RASOI','Track your spice order status.',{crumbs:[['Track My Order','#track']]});
+ const o=ST.tr;return c+`<h1>Track My Order</h1><form data-form="track" class="box row" style="margin:14px 0;max-width:640px"><input type="text" id="to" placeholder="Order ID, e.g. FER-AB12CD" required style="flex:1;min-width:160px"><input type="tel" id="tp" placeholder="Mobile number" required maxlength="10" style="flex:1;min-width:140px"><button class="btn sm" type="submit">Track</button></form>
+ ${o===undefined?'':o?`<div class="box"><h3>${esc(o.id)} · ${esc(o.status)}</h3><div class="tl">${o.status==='Cancelled'?'<span class="bad">Cancelled</span>':STAT.map((s,i)=>`<span class="${i<=STAT.indexOf(o.status)?'done':''}">${s}</span>`).join('')}</div><p>${o.items.map(i=>esc(i.name)+' '+sz(i.size)+' × '+i.qty).join(', ')}</p><p>Total ${inr(o.total)} · ${esc(o.method)} · ${esc(o.pay)}</p><small>Placed ${new Date(o.date).toLocaleString('en-IN')}</small></div>`:'<div class="box"><b class="bad">No order found.</b> Check the order ID and mobile number. Orders placed on a different device or browser are not visible here in this demo.</div>'}`};
+
+V.account=()=>{const c=seo('My Account | FLAVOUR-E-RASOI','Log in, view orders and wishlist.',{crumbs:[['My Account','#account']]});
+ const u=DB.users.find(x=>x.email===DB.sess);
+ if(!u)return c+`<h1>My Account</h1><div class="tabs" style="margin-top:12px"><button class="chip ${ST.acct==='login'?'on':''}" data-act="atab2" data-v="login">Log in</button><button class="chip ${ST.acct==='reg'?'on':''}" data-act="atab2" data-v="reg">Register</button></div>
+ <form class="box" data-form="${ST.acct==='login'?'login':'reg'}" style="max-width:460px;display:grid;gap:10px">${ST.acct==='reg'?'<div><label for="rn1">Name</label><input type="text" id="rn1" required></div><div><label for="rp1">Mobile</label><input type="tel" id="rp1" maxlength="10" required></div>':''}<div><label for="ae">Email</label><input type="email" id="ae" required></div><div><label for="apw">Password</label><input type="password" id="apw" minlength="6" required></div><button class="btn" type="submit">${ST.acct==='login'?'Log in':'Create account'}</button><small>Demo: accounts are stored in this browser only. Guest checkout works without an account.</small></form>`;
+ const os=DB.orders.filter(o=>o.email===u.email||o.phone===u.phone);
+ return c+`<div class="sh"><h1>Hello, ${esc(u.name)}</h1><button class="btn sm w" data-act="logout">Log out</button></div><section class="s"><h2 style="margin-bottom:10px">Order history</h2>${os.length?`<div class="box tw"><table><tr><th>Order</th><th>Date</th><th>Total</th><th>Status</th></tr>${os.map(o=>`<tr><td>${esc(o.id)}</td><td>${new Date(o.date).toLocaleDateString('en-IN')}</td><td>${inr(o.total)}</td><td>${esc(o.status)}</td></tr>`).join('')}</table></div>`:'<div class="box empty">No orders yet.</div>'}</section><section class="s"><h2 style="margin-bottom:10px">Wishlist</h2>${DB.wish.length?grid(DB.wish.map(P).filter(Boolean)):'<div class="box empty">Tap the heart on a spice to save it here.</div>'}</section>`};
+
+V.about=()=>{const c=seo('About FLAVOUR-E-RASOI | Authentic Indian Kitchen Spices','FLAVOUR-E-RASOI is an Indian masala brand focused on authentic flavour, freshness and everyday value.',{crumbs:[['About Us','#about']]});
+ return c+`<div class="two"><div class="prose"><h1>Har Rasoi Ka Asli Swaad</h1><p style="margin-top:12px">Every Indian kitchen has a masala dabba, and every dabba tells a story. FLAVOUR-E-RASOI was created to bring that everyday magic to your table: haldi that colours the dal, dhaniya that perfumes the gravy, lal mirch that wakes up the tadka, jeera that starts it all.</p><h2>What we stand for</h2><ul><li><b>Authentic Indian flavours</b> for everyday home cooking.</li><li><b>Carefully selected spices</b> with a focus on colour and aroma.</li><li><b>Quality-focused processing</b> and careful packing.</li><li><b>Freshness and aroma</b> you notice when you open the pack.</li><li><b>Traditional taste with modern packaging</b> that is easy to store and pour.</li><li><b>Customer satisfaction</b> through simple ordering, honest policies and quick WhatsApp support.</li></ul><h2>Our commitment</h2><p>We keep our promises simple. Clear prices, clear packs, and a real person to talk to if something is not right.</p><div class="cta" style="margin-top:14px"><a class="btn" href="#shop">Shop Now</a><a class="btn g" href="#contact">Talk to us</a></div></div><div class="heroart" style="grid-template-columns:1fr 1fr">${bowl('tp')}${bowl('cp',1)}${bowl('rc')}${bowl('jp',1)}</div></div>`};
+
+V.contact=()=>{const c0=seo('Contact FLAVOUR-E-RASOI | Business Location & WhatsApp','Contact FLAVOUR-E-RASOI on WhatsApp, phone or email. Find our address and check PIN code delivery.',{crumbs:[['Contact Us','#contact']]});const c=DB.cfg;
+ const addr=[c.address,c.city,c.state,c.pin].join(', ');
+ return c0+`<h1>Contact Us</h1><div class="two" style="margin-top:14px"><div style="display:grid;gap:16px"><div class="box"><h3>Reach us</h3><p style="margin:8px 0">Phone: <b>${esc(c.phone)}</b><br>Email: <b>${esc(c.email)}</b></p><div class="cta"><a class="btn g" href="${waLink('Hello FLAVOUR-E-RASOI!')}" target="_blank" rel="noopener">Chat on WhatsApp</a></div><div class="row" style="margin-top:12px"><a class="btn sm w" href="${esc(c.ig)}" target="_blank" rel="noopener">Instagram</a><a class="btn sm w" href="${esc(c.fb)}" target="_blank" rel="noopener">Facebook</a><a class="btn sm w" href="${esc(c.x)}" target="_blank" rel="noopener">Twitter / X</a><a class="btn sm w" href="${esc(c.gbp)}" target="_blank" rel="noopener">Google Business</a></div></div>
+ <form class="box" data-form="enq"><h3>Product enquiry or order</h3><div style="display:grid;gap:10px;margin-top:8px"><div><label for="en">Name</label><input type="text" id="en" required></div><div><label for="em">Message</label><textarea id="em" rows="3" required placeholder="Which spice and how much?"></textarea></div><button class="btn sm g" type="submit">Send on WhatsApp</button></div></form></div>
+ <div style="display:grid;gap:16px"><div class="box"><h3>Business location</h3><p style="margin:8px 0">${esc(addr)}</p><div style="height:150px;border-radius:16px;border:2px dashed var(--mustard);display:grid;place-items:center;background:#fff;margin-bottom:10px"><span style="text-align:center">📍 Map<br><small>Embedded Google Map goes here on the live site</small></span></div><a class="btn sm y" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(addr)}" target="_blank" rel="noopener">Get Directions</a></div>
+ <div class="box"><h3>Delivery availability</h3><p style="margin:6px 0 10px">Check if we deliver to your PIN code.</p>${pinBox('pin3')}</div></div></div>`};
+
+V.blog=()=>{const c=seo('Spice Blog | Recipes, Storage and Buying Tips','Read guides on turmeric, choosing good quality spices, whole vs ground spices and storing masala.',{crumbs:[['Blog','#blog']]});
+ return c+`<h1>The Masala Blog</h1><div class="grid" style="margin-top:14px">${BLOG.map(b=>`<a class="card" href="#blog-${b.id}" style="text-decoration:none"><div class="bd"><span class="pill g" style="align-self:flex-start">Guide</span><h3>${esc(b.t)}</h3><p>${esc(b.d)}</p><b style="color:var(--orange)">Read more →</b></div></a>`).join('')}</div>`};
+function blogPost(id){const b=BLOG.find(x=>x.id===id);if(!b)return notFound();const c=seo(b.t+' | FLAVOUR-E-RASOI Blog',b.d,{crumbs:[['Blog','#blog'],[b.t,'#blog-'+id]]});
+ return c+`<article class="prose"><h1>${esc(b.t)}</h1>${b.b.map(p=>`<p style="margin-top:12px">${esc(p)}</p>`).join('')}<div class="cta" style="margin-top:18px"><a class="btn" href="#shop">Shop spices</a><a class="btn w" href="#blog">More articles</a></div></article>`}
+V.faqs=()=>{const c=seo('FAQs | FLAVOUR-E-RASOI','Answers about ordering, delivery, payments, returns and storing spices.',{crumbs:[['FAQs','#faqs']]});
+ return c+`<h1 style="margin-bottom:14px">Frequently Asked Questions</h1><div class="prose">${FAQ.map(f=>`<details class="faq"><summary>${esc(f[0])}</summary><p style="margin-top:8px">${esc(f[1])}</p></details>`).join('')}</div>`};
+function policy(k){const p=POL[k];const c=seo(p[0]+' | FLAVOUR-E-RASOI',p[0]+' for FLAVOUR-E-RASOI customers.',{crumbs:[[p[0],'#'+k]]});
+ return c+`<div class="prose"><h1>${esc(p[0])}</h1><div class="note">Template for the store owner: replace the [bracketed] details and have a legal professional confirm it fits your business and current Indian law before launch.</div>${p[1].map(s=>`<h2>${esc(s[0])}</h2><p>${esc(s[1])}</p>`).join('')}<p><small>Last updated: ${new Date().toLocaleDateString('en-IN')}</small></p></div>`}
+const notFound=()=>seo('Page not found | FLAVOUR-E-RASOI','Page not found.')+'<div class="box empty"><h2>Page not found</h2><a class="btn" href="#home">Go home</a></div>';
+
+/* ================= Admin (browser-only demo) ================= */
+V.admin=()=>{seo('Owner admin | FLAVOUR-E-RASOI','Store admin');
+ if(!ST.admin)return `<h1>Owner Login</h1><form class="box" data-form="alogin" style="max-width:380px;margin-top:12px;display:grid;gap:10px"><div><label for="ap">Admin passcode</label><input type="password" id="ap" required></div><button class="btn" type="submit">Open admin</button><small>Starter passcode: admin123. Change it in Settings straight away. This panel runs in your browser only: data is not shared with other devices.</small></form>`;
+ const T=[['dash','Dashboard'],['prod','Products'],['ord','Orders'],['cust','Customers'],['coup','Coupons'],['rev','Reviews'],['site','Site content'],['seo','SEO files'],['set','Settings']];
+ return `<div class="sh"><h1>Admin</h1><button class="btn sm w" data-act="alogout">Log out</button></div><div class="note">Demo admin: stored in this browser only. For real shared inventory, orders and payments, this needs a hosted backend and database.</div><div class="tabs">${T.map(t=>`<button class="chip ${ST.atab===t[0]?'on':''}" data-act="atab" data-v="${t[0]}">${t[1]}</button>`).join('')}</div>${A[ST.atab]()}`};
+const A={};
+A.dash=()=>{const os=DB.orders.filter(o=>o.status!=='Cancelled'),rev=os.reduce((a,o)=>a+o.total,0),by={};os.forEach(o=>o.items.forEach(i=>{by[i.name]=by[i.name]||{q:0,r:0};by[i.name].q+=i.qty;by[i.name].r+=i.u*i.qty}));
+ const mx=Math.max(1,...Object.values(by).map(x=>x.r));
+ return `<div class="kpis"><div class="kpi"><small>Revenue</small><b>${inr(rev)}</b></div><div class="kpi"><small>Orders</small><b>${DB.orders.length}</b></div><div class="kpi"><small>Pending</small><b>${DB.orders.filter(o=>['Placed','Confirmed'].includes(o.status)).length}</b></div><div class="kpi"><small>Low stock</small><b>${DB.products.filter(p=>p.stock<15).length}</b></div></div><div class="box"><h3>Sales by product</h3>${Object.keys(by).length?Object.entries(by).map(([n,x])=>`<div style="margin:8px 0"><div class="row"><span>${esc(n)}</span><span class="sp"></span><b>${inr(x.r)} · ${x.q} units</b></div><div class="bar2" style="width:${x.r/mx*100}%"></div></div>`).join(''):'<p class="empty">No sales yet.</p>'}</div>`};
+A.prod=()=>{const e=ST.edit?(ST.edit==='new'?{id:'',cat:'ground',name:'',hi:'',kind:'tp',color:'#E8A400',prices:{100:0,200:0,500:0,1000:0},stock:50,sold:0,desc:'',det:'',stor:''}:P(ST.edit)):null;
+ return `<div class="row" style="margin-bottom:10px"><button class="btn sm" data-act="pnew">Add product</button></div>${e?prodForm(e):''}<div class="box tw"><table><tr><th>Product</th><th>Cat</th><th>100g</th><th>1kg</th><th>Stock</th><th></th></tr>${DB.products.map(p=>`<tr><td>${esc(p.name)}</td><td>${p.cat}</td><td>${inr(p.prices[100])}</td><td>${inr(p.prices[1000])}</td><td>${p.stock}</td><td class="row"><button class="btn sm y" data-act="pedit" data-id="${p.id}">Edit</button><button class="btn sm w" data-act="pdel" data-id="${p.id}">Delete</button></td></tr>`).join('')}</table></div>`};
+const prodForm=e=>`<form class="box" data-form="prod" data-id="${esc(e.id)}" style="margin-bottom:14px"><h3>${e.id?'Edit':'New'} product</h3><div class="fg" style="margin-top:10px"><div><label for="f1">Name</label><input type="text" id="f1" required value="${esc(e.name)}"></div><div><label for="f2">Hindi name</label><input type="text" id="f2" value="${esc(e.hi)}"></div>
+ <div><label for="f3">Category</label><select id="f3" style="width:100%"><option value="ground" ${e.cat==='ground'?'selected':''}>Ground</option><option value="whole" ${e.cat==='whole'?'selected':''}>Whole</option></select></div><div><label for="f4">Spice look</label><select id="f4" style="width:100%">${[['tp','Turmeric'],['cp','Coriander'],['rc','Red chilli'],['jp','Cumin']].map(k=>`<option value="${k[0]}" ${e.kind===k[0]?'selected':''}>${k[1]}</option>`).join('')}</select></div>
+ ${SIZES.map(s=>`<div><label for="pr${s}">Price ${sz(s)} (₹)</label><input type="number" id="pr${s}" min="1" required value="${e.prices[s]||''}"></div>`).join('')}<div><label for="f5">Stock</label><input type="number" id="f5" min="0" value="${e.stock}"></div><div><label for="f6">Pack colour</label><input type="text" id="f6" value="${esc(e.color)}"></div>
+ <div class="full"><label for="f7">Description</label><textarea id="f7" rows="2">${esc(e.desc)}</textarea></div><div class="full"><label for="f8">Product information</label><textarea id="f8" rows="2">${esc(e.det)}</textarea></div><div class="full"><label for="f9">Storage instructions</label><textarea id="f9" rows="2">${esc(e.stor)}</textarea></div>
+ <div class="full"><label for="fi">Product photo (optional)</label><input type="file" id="fi" accept="image/*"></div><div class="full row"><label class="row"><input type="checkbox" id="b1" ${e.best?'checked':''}> Best seller</label><label class="row"><input type="checkbox" id="b2" ${e.feat?'checked':''}> Featured</label><label class="row"><input type="checkbox" id="b3" ${e.isnew?'checked':''}> New arrival</label></div></div><div class="row" style="margin-top:12px"><button class="btn sm" type="submit">Save product</button><button class="btn sm w" type="button" data-act="pcancel">Cancel</button></div></form>`;
+A.ord=()=>`<div class="box tw">${DB.orders.length?`<table><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Payment</th><th>Status</th></tr>${DB.orders.slice().reverse().map(o=>`<tr><td>${esc(o.id)}<br><small>${new Date(o.date).toLocaleDateString('en-IN')}</small></td><td>${esc(o.name)}<br><small>${esc(o.phone)} · ${esc(o.city)} ${esc(o.pin)}</small></td><td>${o.items.map(i=>esc(i.name)+' '+sz(i.size)+'×'+i.qty).join('<br>')}</td><td>${inr(o.total)}</td><td>${esc(o.method)}<br><select data-act="paystat" data-id="${o.id}" aria-label="Payment status">${['Pending','Paid','Refunded'].map(s=>`<option ${o.pay.startsWith(s)?'selected':''}>${s}</option>`).join('')}</select></td><td><select data-act="ostat" data-id="${o.id}" aria-label="Order status">${STAT.concat('Cancelled').map(s=>`<option ${o.status===s?'selected':''}>${s}</option>`).join('')}</select></td></tr>`).join('')}</table>`:'<p class="empty">No orders yet.</p>'}</div>`;
+A.cust=()=>{const m={};DB.orders.forEach(o=>{const k=o.phone;m[k]=m[k]||{n:o.name,p:o.phone,e:o.email,c:0,t:0};m[k].c++;m[k].t+=o.total});
+ return `<div class="box tw"><table><tr><th>Name</th><th>Phone</th><th>Email</th><th>Orders</th><th>Spent</th></tr>${Object.values(m).map(x=>`<tr><td>${esc(x.n)}</td><td>${esc(x.p)}</td><td>${esc(x.e)}</td><td>${x.c}</td><td>${inr(x.t)}</td></tr>`).join('')||'<tr><td colspan="5">No customers yet.</td></tr>'}</table></div><div class="box" style="margin-top:14px"><h3>Newsletter subscribers (${DB.news.length})</h3><p>${DB.news.map(esc).join(', ')||'None yet.'}</p></div>`};
+A.coup=()=>`<form data-form="coup" class="box fg" style="margin-bottom:14px"><div><label for="c1">Code</label><input type="text" id="c1" required></div><div><label for="c2">Type</label><select id="c2" style="width:100%"><option value="pct">Percent off</option><option value="flat">Flat ₹ off</option></select></div><div><label for="c3">Value</label><input type="number" id="c3" min="1" required></div><div><label for="c4">Minimum order (₹)</label><input type="number" id="c4" min="0" value="0"></div><div style="align-self:end"><button class="btn sm" type="submit">Add coupon</button></div></form><div class="box tw"><table><tr><th>Code</th><th>Offer</th><th>Min</th><th>Active</th><th></th></tr>${DB.coupons.map((c,i)=>`<tr><td><b>${esc(c.code)}</b></td><td>${c.type==='pct'?c.val+'%':inr(c.val)}</td><td>${inr(c.min)}</td><td><input type="checkbox" data-act="ctog" data-i="${i}" ${c.on?'checked':''} aria-label="Active"></td><td><button class="btn sm w" data-act="cdel" data-i="${i}">Delete</button></td></tr>`).join('')}</table></div>`;
+A.rev=()=>`<div style="display:grid;gap:10px">${DB.reviews.map((r,i)=>`<div class="row">${'<div style="flex:1">'+rev(r)+'</div>'}<button class="btn sm w" data-act="rdel" data-i="${i}">Delete</button></div>`).join('')||'<div class="box empty">No reviews yet.</div>'}</div>`;
+A.site=()=>`<form class="box" data-form="site" style="display:grid;gap:10px"><div><label for="s1">Promotional banner (top of every page, leave blank to hide)</label><input type="text" id="s1" value="${esc(DB.cfg.promo)}"></div><button class="btn sm" type="submit" style="justify-self:start">Save banner</button></form><p class="note">Homepage sections are fed by product flags (Best seller, Featured, New) and active coupons.</p>`;
+A.seo=()=>{const d=DB.cfg.domain.replace(/\/$/,'');const r=['home','shop','ground-spices','whole-spices','about','contact','blog','faqs','track','privacy','terms','shipping','returns','cancellation','payment-policy','disclaimer','cookies','grievance'].concat(DB.products.map(p=>'p-'+p.id),BLOG.map(b=>'blog-'+b.id));
+ const sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+r.map(x=>`  <url><loc>${d}/${x==='home'?'':x}</loc></url>`).join('\n')+'\n</urlset>';
+ const rb=`User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /checkout\nDisallow: /account\nSitemap: ${d}/sitemap.xml`;
+ return `<div class="note">Copy these into your live site's root. Set your real domain in Settings first.</div><div class="box"><h3>sitemap.xml</h3><textarea rows="8" readonly id="sm">${esc(sm)}</textarea><button class="btn sm y" data-act="copy" data-t="sm" style="margin-top:8px">Copy</button></div><div class="box" style="margin-top:14px"><h3>robots.txt</h3><textarea rows="6" readonly id="rb">${esc(rb)}</textarea><button class="btn sm y" data-act="copy" data-t="rb" style="margin-top:8px">Copy</button></div>`};
+A.set=()=>{const c=DB.cfg,f=(k,l)=>`<div><label for="c_${k}">${l}</label><input type="text" id="c_${k}" value="${esc(c[k])}"></div>`;
+ return `<form class="box" data-form="set"><div class="fg">${f('wa','WhatsApp number with country code, digits only')}${f('phone','Business phone')}${f('email','Business email')}${f('address','Address')}${f('city','City')}${f('state','State')}${f('pin','PIN code')}${f('fb','Facebook URL')}${f('ig','Instagram URL')}${f('x','Twitter / X URL')}${f('gbp','Google Business Profile URL')}${f('domain','Website domain, e.g. https://www.yourdomain.in')}${f('gaId','Google Analytics ID (G-XXXX)')}${f('freeAbove','Free delivery above (₹)')}${f('shipFee','Delivery fee (₹)')}${f('prefixes','Serviceable PIN prefixes, comma separated (blank = all India)')}${f('adminPass','Admin passcode')}</div><button class="btn sm" type="submit" style="margin-top:12px">Save settings</button></form><div class="box" style="margin-top:14px"><h3>Reset</h3><p>Clear all demo data stored in this browser.</p><button class="btn sm w" data-act="reset" style="margin-top:8px">Reset everything</button></div>`};
+
+/* ================= Router ================= */
+function render(){
+ const r=ST.route;let h;
+ if(r.startsWith('p-'))h=product(r.slice(2));else if(r.startsWith('blog-'))h=blogPost(r.slice(5));else if(POL[r])h=policy(r);else h=(V[r]||notFound)();
+ $('#app').innerHTML=h;chrome();
+}
+function go(){ST.route=(location.hash||'#home').slice(1).replace(/^$/,'home');$('#nav').classList.remove('open');render();window.scrollTo(0,0)}
+addEventListener('hashchange',go);
+
+/* ================= Events ================= */
+function pinRun(f){const v=f.querySelector('input').value;const r=pinCheck(v);const s=f.querySelector('.pinres');s.className='pinres '+(r.ok?'ok':'bad');s.textContent=r.msg;const z=$('#cz');if(z&&!z.value&&r.ok)z.value=v}
+async function hash(s){try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){return btoa(s)}}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-act]');if(!t)return;const a=t.dataset.act,id=t.dataset.id,v=t.dataset.v;
+ if(a==='cardsize')return;
+ if(a==='menu'){$('#nav').classList.toggle('open');return}
+ if(a==='clearq'){e.preventDefault();ST.q='';render();return}
+ if(a==='wish'){const i=DB.wish.indexOf(id);if(i<0){DB.wish.push(id);toast('Saved to wishlist')}else DB.wish.splice(i,1);save('wish');render();return}
+ if(a==='add'){const s=ST.size[id]||100;if(addCart(id,s,1)){toast(P(id).name+' added to cart')}return}
+ if(a==='psize'){ST.size[id]=+v;render();return}
+ if(a==='pq'){ST.qty[id]=Math.max(1,Math.min(99,(ST.qty[id]||1)+ +v));render();return}
+ if(a==='padd'){if(addCart(id,ST.size[id]||100,ST.qty[id]||1))toast('Added to cart');return}
+ if(a==='buy'){if(addCart(id,ST.size[id]||100,ST.qty[id]||1))location.hash='#checkout';return}
+ if(a==='cq'){const c=DB.cart.find(x=>x.id===id&&x.size===+t.dataset.s);c.qty+= +v;if(c.qty<1)c.qty=1;save('cart');render();return}
+ if(a==='rm'){DB.cart=DB.cart.filter(x=>!(x.id===id&&x.size===+t.dataset.s));save('cart');render();return}
+ if(a==='atab2'){ST.acct=v;render();return}
+ if(a==='logout'){DB.sess=null;save('sess');render();return}
+ if(a==='alogout'){ST.admin=false;render();return}
+ if(a==='atab'){ST.atab=v;ST.edit=null;render();return}
+ if(a==='pnew'){ST.edit='new';render();return}
+ if(a==='pedit'){ST.edit=id;render();return}
+ if(a==='pcancel'){ST.edit=null;render();return}
+ if(a==='pdel'){if(DB.products.length&&confirmDel(id)){}return}
+ if(a==='ctog'){DB.coupons[+t.dataset.i].on=t.checked?1:0;save('coupons');return}
+ if(a==='cdel'){DB.coupons.splice(+t.dataset.i,1);save('coupons');render();return}
+ if(a==='rdel'){DB.reviews.splice(+t.dataset.i,1);save('reviews');render();return}
+ if(a==='copy'){const el=document.getElementById(t.dataset.t);el.select();try{navigator.clipboard.writeText(el.value).then(()=>toast('Copied'),()=>toast('Select and copy manually'))}catch(x){toast('Select and copy manually')}return}
+ if(a==='reset'){if(t.dataset.sure){K.forEach(k=>{try{localStorage.removeItem('fer_'+k)}catch(x){}});load();ST.admin=false;toast('All data reset');go()}else{t.dataset.sure=1;t.textContent='Tap again to confirm reset';}return}
+});
+function confirmDel(id){const b=document.querySelector(`[data-act=pdel][data-id="${id}"]`);if(b.dataset.sure){DB.products=DB.products.filter(p=>p.id!==id);DB.cart=DB.cart.filter(c=>c.id!==id);save('products');save('cart');render();toast('Product deleted')}else{b.dataset.sure=1;b.textContent='Confirm delete'}return true}
+document.addEventListener('change',e=>{
+ const t=e.target.closest('[data-act]');if(!t)return;const a=t.dataset.act;
+ if(a==='cardsize'){ST.size[t.dataset.id]=+t.value;const p=P(t.dataset.id);document.querySelector(`[data-pr="${t.dataset.id}"]`).textContent=inr(p.prices[+t.value])}
+ if(a==='sort'){ST.sort=t.value;render()}
+ if(a==='ostat'){const o=DB.orders.find(x=>x.id===t.dataset.id);o.status=t.value;o.hist=(o.hist||[]).concat({s:t.value,t:Date.now()});save('orders');toast('Status updated')}
+ if(a==='paystat'){const o=DB.orders.find(x=>x.id===t.dataset.id);o.pay=t.value;save('orders');toast('Payment updated')}
+});
+document.addEventListener('submit',async e=>{
+ const f=e.target.closest('[data-form]');if(!f)return;e.preventDefault();const k=f.dataset.form,g=i=>(f.querySelector('#'+i)||{}).value;
+ if(k==='pin'){pinRun(f);return}
+ if(k==='news'){const m=g('nm').trim();if(!DB.news.includes(m))DB.news.push(m);save('news');f.reset();toast('Thanks for subscribing!');return}
+ if(k==='coupon'){const c=g('cpn').trim().toUpperCase(),cp=DB.coupons.find(x=>x.code===c&&x.on),t=cartCalc();if(!cp)toast('Invalid coupon');else if(t.sub<cp.min)toast('Add '+inr(cp.min-t.sub)+' more to use '+c);else{ST.coupon=c;toast('Coupon applied')}render();return}
+ if(k==='review'){DB.reviews.push({pid:f.dataset.id,name:g('rn').trim(),rating:+g('rr'),text:g('rt').trim(),date:Date.now()});save('reviews');toast('Thanks for your review!');render();return}
+ if(k==='enq'){window.open(waLink('Hi, I am '+g('en')+'. '+g('em')),'_blank');return}
+ if(k==='track'){const id=g('to').trim().toUpperCase(),ph=g('tp').trim();ST.tr=DB.orders.find(o=>o.id===id&&o.phone===ph)||null;render();return}
+ if(k==='reg'){const em=g('ae').trim().toLowerCase();if(DB.users.some(u=>u.email===em)){toast('This email is already registered');return}DB.users.push({name:g('rn1').trim(),phone:g('rp1').trim(),email:em,pw:await hash(g('apw'))});DB.sess=em;save('users');save('sess');toast('Account created');render();return}
+ if(k==='login'){const em=g('ae').trim().toLowerCase(),h=await hash(g('apw')),u=DB.users.find(x=>x.email===em&&x.pw===h);if(!u){toast('Wrong email or password');return}DB.sess=em;save('sess');render();return}
+ if(k==='alogin'){if(g('ap')===DB.cfg.adminPass){ST.admin=true;render()}else toast('Wrong passcode');return}
+ if(k==='checkout'){const t=cartCalc(),pn=g('cz').trim(),pr=pinCheck(pn);if(!pr.ok){toast(pr.msg);return}
+  const bad=t.lines.find(l=>l.p.stock<l.c.qty);if(bad){toast('Only '+bad.p.stock+' left of '+bad.p.name);return}
+  const method=f.querySelector('[name=pay]:checked').value;
+  const o={id:'FER-'+Date.now().toString(36).toUpperCase().slice(-5)+Math.random().toString(36).toUpperCase().slice(2,4),date:Date.now(),items:t.lines.map(l=>({id:l.p.id,name:l.p.name,size:l.c.size,qty:l.c.qty,u:l.u})),name:g('cn').trim(),phone:g('cp').trim(),email:g('ce').trim().toLowerCase(),addr:g('ca').trim(),city:g('cc2').trim(),state:g('cs').trim(),pin:pn,method,sub:t.sub,disc:t.disc,ship:t.ship,total:t.total,coupon:ST.coupon,status:'Placed',pay:method==='COD'?'Pending (pay on delivery)':'Pending (UPI after confirmation)',hist:[{s:'Placed',t:Date.now()}]};
+  t.lines.forEach(l=>{l.p.stock-=l.c.qty;l.p.sold+=l.c.qty});DB.orders.push(o);DB.cart=[];ST.coupon=null;ST.last=o;['orders','products','cart'].forEach(save);location.hash='#done';return}
+ if(k==='prod'){const id0=f.dataset.id,n=g('f1').trim(),slug=id0||n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const e0=id0?P(id0):{sold:0};const pr={};SIZES.forEach(s=>pr[s]=+g('pr'+s));
+  const np=Object.assign(e0,{id:slug,name:n,hi:g('f2').trim(),cat:g('f3'),kind:g('f4'),whole:g('f3')==='whole'?1:0,color:g('f6').trim()||'#E8A400',prices:pr,stock:+g('f5')||0,desc:g('f7'),det:g('f8'),stor:g('f9'),best:f.querySelector('#b1').checked?1:0,feat:f.querySelector('#b2').checked?1:0,isnew:f.querySelector('#b3').checked?1:0});
+  const file=f.querySelector('#fi').files[0];
+  const fin=()=>{if(!id0)DB.products.push(np);save('products');ST.edit=null;toast('Product saved');render()};
+  if(file){const rd=new FileReader();rd.onload=()=>{const im=new Image();im.onload=()=>{const cv=document.createElement('canvas'),r=Math.min(1,600/Math.max(im.width,im.height));cv.width=im.width*r;cv.height=im.height*r;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);np.img=cv.toDataURL('image/jpeg',.82);fin()};im.src=rd.result};rd.readAsDataURL(file)}else fin();return}
+ if(k==='coup'){const c=g('c1').trim().toUpperCase();DB.coupons.push({code:c,type:g('c2'),val:+g('c3'),min:+g('c4')||0,on:1});save('coupons');render();toast('Coupon added');return}
+ if(k==='site'){DB.cfg.promo=g('s1');save('cfg');chrome();toast('Banner saved');return}
+ if(k==='set'){Object.keys(CFG0).forEach(x=>{const el=f.querySelector('#c_'+x);if(el)DB.cfg[x]=['freeAbove','shipFee'].includes(x)?(+el.value||0):el.value.trim()});save('cfg');chrome();toast('Settings saved');return}
+});
+/* search with suggestions */
+const qi=$('#q'),sg=$('#sug');
+qi.addEventListener('input',()=>{const v=qi.value.trim().toLowerCase();if(!v){sg.style.display='none';return}
+ const m=DB.products.filter(p=>(p.name+' '+p.hi).toLowerCase().includes(v)).slice(0,5);
+ sg.innerHTML=m.map(p=>`<a href="#p-${p.id}"><span>${esc(p.name)}</span><small>${esc(p.hi)}</small></a>`).join('')||'<a href="#shop"><span>No match</span></a>';sg.style.display='block'});
+qi.addEventListener('keydown',e=>{if(e.key==='Enter'){ST.q=qi.value.trim();sg.style.display='none';if(location.hash==='#shop')render();else location.hash='#shop'}});
+document.addEventListener('click',e=>{if(!e.target.closest('.sbox'))sg.style.display='none';else if(e.target.closest('#sug a'))setTimeout(()=>{sg.style.display='none';qi.value=''},0)});
+go();
+</script>
+</body>
+</html>
